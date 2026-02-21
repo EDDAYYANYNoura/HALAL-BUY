@@ -1,0 +1,137 @@
+/* ---------- Global ---------- */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #fdf6f0;
+    color: #333;
+}
+
+a { text-decoration: none; }
+
+/* ---------- Header ---------- */
+header {
+    background-color: white;
+    padding: 15px 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .logo { width: 160px; display: block; margin: 0 auto 10px; animation: bounceLogo 1.2s ease forwards; }
+.logo-text { font-size:2em; font-weight:bold; color:#d19c6b; text-align:center; margin-bottom:10px; animation: bounceLogo 1.2s ease forwards; }
+
+nav ul { list-style:none; display:flex; justify-content:center; gap:20px; padding:0; }
+nav a { color:#333; font-weight:bold; transition: color 0.3s; }
+nav a:hover { color:#d19c6b; }
+
+/* ---------- Banner ---------- */
+.banner {
+    background-color: #d19c6b;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-weight: bold;
+    font-size: 1em;
+    animation: fadeInUp 1s ease forwards;
+}
+
+/* ---------- Hero ---------- */
+.hero { text-align:center; padding:60px 20px; background-color:#fffaf0; border-bottom:1px solid #eee; }
+.hero h2, .hero p, .hero .btn { opacity:0; animation: fadeInUp 1s ease forwards; }
+.hero h2 { animation-delay:0.2s; }
+.hero p { animation-delay:0.4s; }
+.hero .btn { animation-delay:0.6s; background-color:#d19c6b; color:white; padding:12px 25px; border-radius:5px; font-weight:bold; transition: background-color 0.3s; }
+.hero .btn:hover { background-color:#b8864b; }
+
+/* ---------- Best-Sellers ---------- */
+.best-sellers h3 { text-align:center; margin:20px 0; color:#b8864b; }
+.best-sellers .produits { display:flex; flex-wrap:wrap; justify-content:center; gap:25px; }
+
+/* ---------- Card ---------- */
+.card {
+    background-color:white; width:270px; border-radius:10px; padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;
+    transition: transform 0.3s, box-shadow 0.3s; opacity:0; animation: fadeInUp 0.8s ease forwards;
+}
+.card:hover { transform:translateY(-5px); box-shadow:0 6px 20px rgba(0,0,0,0.15); }
+.card img { width:100%; height:200px; object-fit:cover; border-radius:8px; margin-bottom:12px; }
+.card h4 { margin-bottom:10px; font-size:1.2em; color:#d19c6b; }
+.card p { font-size:0.95em; margin-bottom:10px; }
+.card button { background-color:#d19c6b; border:none; color:white; padding:10px 20px; border-radius:5px; cursor:pointer; font-weight:bold; transition: transform 0.2s, background-color 0.3s; }
+.card button:hover { transform:scale(1.05); background-color:#b8864b; }
+
+/* ---------- Features ---------- */
+.features { display:flex; justify-content:space-around; padding:25px 20px; background-color:white; text-align:center; gap:15px; }
+.features div { font-weight:bold; font-size:1.1em; }
+
+/* ---------- Footer ---------- */
+footer { background-color:white; padding:20px; text-align:center; margin-top:20px; border-top:1px solid #eee; font-size:0.95em; }
+
+/* ---------- Animations ---------- */
+@keyframes fadeInUp { 0% { opacity:0; transform:translateY(20px); } 100% { opacity:1; transform:translateY(0); } }
+@keyframes bounceLogo { 0% { transform:translateY(-20px); opacity:0; } 50% { transform:translateY(5px); opacity:1; } 100% { transform:translateY(0); } }
+
+/* ---------- Responsive ---------- */
+@media (max-width:768px){
+    .produits { flex-direction:column; align-items:center; }
+    .features { flex-direction:column; gap:10px; }
+    nav ul { flex-direction:column; gap:10px; }
+    .hero h2 { font-size:1.8em; }
+}
+/* Carousel central */
+.carousel {
+    position: relative;
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.carousel-item {
+    display: none;
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.carousel-item.active {
+    display: block;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.carousel-info h3 {
+    margin-bottom: 10px;
+    color: #d19c6b;
+}
+.carousel-info p {
+    margin-bottom: 8px;
+}
+.carousel-info .prix {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.carousel button.prev,
+.carousel button.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.3);
+    color: white;
+    border: none;
+    font-size: 2em;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.carousel button.prev { left: 10px; }
+.carousel button.next { right: 10px; }

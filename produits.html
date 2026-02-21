@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Produits - Halal Buy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <img src="pics/logo.png" alt="Halal Buy Logo" class="logo">
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="panier">🛒 Panier (<span id="count">0</span>)</div>
+</header>
+
+<section class="produits-section">
+    <h2 class="section-title">Nos Produits</h2>
+
+    <!-- Carousel pour produit principal -->
+    <div class="carousel">
+        <div class="carousel-item active">
+            <img src="pics/Abaya.webp" alt="Abaya Élégante">
+            <div class="carousel-info">
+                <h3>Abaya Élégante</h3>
+                <p>Abaya confortable, tissu léger et coupe ample.</p>
+                <p class="prix">260 DH</p>
+                <button onclick="ajouterPanier()">Ajouter au panier</button>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="pics/ONE STEP.webp" alt="Brosse Thermique">
+            <div class="carousel-info">
+                <h3>Brosse Thermique Originale</h3>
+                <p>Brosse thermique originale de haute qualité. Couleur rose élégante.</p>
+                <p class="prix">200 DH</p>
+                <button onclick="ajouterPanier()">Ajouter au panier</button>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="pics/mabkhara.jfif" alt="Mabkhara Électrique">
+            <div class="carousel-info">
+                <h3>Mabkhara Électrique</h3>
+                <p>Mabkhara électrique pratique et moderne.</p>
+                <p class="prix">150 DH</p>
+                <button onclick="ajouterPanier()">Ajouter au panier</button>
+            </div>
+        </div>
+        <!-- Flèches de navigation -->
+        <button class="prev" onclick="prevSlide()">&#10094;</button>
+        <button class="next" onclick="nextSlide()">&#10095;</button>
+    </div>
+
+    <!-- Karts supplémentaires en dessous -->
+    <div class="produits">
+        <article class="card">
+            <img src="pics/Abaya.webp" alt="Abaya Élégante">
+            <h3>Abaya Élégante</h3>
+            <p>260 DH</p>
+            <button onclick="ajouterPanier()">Ajouter au panier</button>
+        </article>
+        <article class="card">
+            <img src="pics/ONE STEP.webp" alt="Brosse Thermique">
+            <h3>Brosse Thermique Originale</h3>
+            <p>200 DH</p>
+            <button onclick="ajouterPanier()">Ajouter au panier</button>
+        </article>
+        <article class="card">
+            <img src="pics/mabkhara.jfif" alt="Mabkhara Électrique">
+            <h3>Mabkhara Électrique</h3>
+            <p>150 DH</p>
+            <button onclick="ajouterPanier()">Ajouter au panier</button>
+        </article>
+    </div>
+</section>
+
+<footer>
+    <p>Livraison gratuite à LAAYOUNE et SMARA</p>
+    <p>+212608824184 | nouraeddayyany@gmail.com</p>
+    <p>&copy; 2026 NouraShop</p>
+</footer>
+
+</body>
+</html>
